@@ -8,4 +8,4 @@ It does this by making _reasonable_ changes to vanilla Minecraft:
 * renewal recipes to increase item usefulness (e.g. smelting rotten flesh for leather).
 
 
-## Recipes
+# Recipes
