@@ -3,6 +3,10 @@
 This is a landing page for developers of this mod.
 
 
+## Documentation
+
+* Data Packs: https://minecraft.fandom.com/wiki/Data_pack?utm_source=pocket_mylist
+
 ## Tools
 
 * Custom recipes tool (among a big list of other tools): https://minecraft.tools/en/custom-crafting.php
