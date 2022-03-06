@@ -9,6 +9,7 @@ This is a landing page for developers of this mod.
 
 ## Tools
 
+* Recipe design tool: https://crafting.thedestruc7i0n.ca/
 * Custom recipes tool (among a big list of other tools): https://minecraft.tools/en/custom-crafting.php
 * Command generator: https://mcstacker.net/
 
