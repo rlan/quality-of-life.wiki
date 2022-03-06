@@ -5,7 +5,7 @@ This is a landing page for developers of this mod.
 
 ## Documentation
 
-* Data Packs: https://minecraft.fandom.com/wiki/Data_pack?utm_source=pocket_mylist
+* Data Packs: https://minecraft.fandom.com/wiki/Data_pack
 
 ## Tools
 
@@ -14,5 +14,5 @@ This is a landing page for developers of this mod.
 
 ## Similar mods
 
-* Custom recipes: https://www.reddit.com/r/Minecraft/comments/91s3uc/a_handful_of_vanilla_custom_recipes_for_113_data/?utm_source=pocket_mylist
+* Custom recipes: https://www.reddit.com/r/Minecraft/comments/91s3uc/a_handful_of_vanilla_custom_recipes_for_113_data/
 
