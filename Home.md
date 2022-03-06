@@ -7,6 +7,7 @@ It does this by making _reasonable_ changes to vanilla Minecraft:
 * recipes to remove randomness (e.g. crafting instead of harvesting flint from gravel).
 * renewal recipes to increase item usefulness (e.g. smelting rotten flesh for leather).
 
+Developers: [[landing page|Developers]]
 
 # Recipes
 
